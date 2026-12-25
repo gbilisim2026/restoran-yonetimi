@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yönetim Paneli</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/admin.css"></head>
+<body class="admin-body">
+<aside id="sidebar" class="sidebar"><a class="brand admin-brand" href="/"><span><i class="fa-solid fa-utensils"></i></span><b>Lezzet Sofrası</b></a>
+<nav>
+<button class="active" data-page="dashboard"><i class="fa-solid fa-chart-pie"></i>Dashboard</button>
+<button data-page="orders"><i class="fa-solid fa-receipt"></i>Siparişler</button>
+<button data-page="categories"><i class="fa-solid fa-tags"></i>Kategoriler</button>
+<button data-page="products"><i class="fa-solid fa-bowl-food"></i>Ürünler</button>
+<button data-page="reservations"><i class="fa-solid fa-calendar-check"></i>Rezervasyonlar</button>
+<button data-page="tables"><i class="fa-solid fa-chair"></i>Masalar</button>
+<button data-page="users"><i class="fa-solid fa-users"></i>Müşteriler</button>
+<button data-page="staff"><i class="fa-solid fa-user-tie"></i>Personel</button>
+<button data-page="reports"><i class="fa-solid fa-chart-column"></i>Raporlar</button>
+<button data-page="settings"><i class="fa-solid fa-gear"></i>Ayarlar</button>
+<button id="adminLogout"><i class="fa-solid fa-right-from-bracket"></i>Çıkış yap</button>
+</nav></aside>
+<main class="admin-main"><header class="admin-header"><button id="menuToggle"><i class="fa-solid fa-bars"></i></button><div><b id="adminName">Yönetici</b><span id="adminRole">Admin</span></div></header>
+<div id="adminContent" class="admin-content"></div></main>
+<div id="adminModal" class="modal"><div class="modal-card"><button class="modal-close">&times;</button><div id="adminModalBody"></div></div></div>
+<div id="toast" class="toast"></div><script src="/admin.js"></script>
+</body></html>

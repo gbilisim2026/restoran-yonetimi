@@ -1,0 +1,19 @@
+{
+  "name": "restoran-yonetim-sistemi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restoran sipariş ve rezervasyon yönetim sistemi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js --watch"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "11.10.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0"
+  }
+}

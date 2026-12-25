@@ -1,0 +1,369 @@
+1. PROMPT:
+
+Restoran sipariş sistemi
+
+Menü ve kategori yönetimi
+
+Online sipariş verme
+
+Sipariş durumunu takip etme
+
+Restoran yönetim paneli
+
+Masa rezervasyonu
+
+bu proje için uygun promptu yazar mısın sqlite + javascript ile yapılması için
+
+2.PROMPT:
+
+Restoran Sipariş ve Rezervasyon Yönetim Sistemi
+
+Modern, kullanıcı dostu, responsive ve veritabanı destekli bir restoran sipariş ve rezervasyon web uygulaması geliştirmeni istiyorum.
+
+Projeyi tamamen JavaScript kullanarak geliştir. Backend tarafında Node.js ve Express.js, veritabanı tarafında SQLite kullan.
+
+1. Kullanılacak teknolojiler
+Frontend: HTML5, CSS3, JavaScript
+Backend: Node.js
+Backend framework: Express.js
+Veritabanı: SQLite
+Veritabanı kütüphanesi: better-sqlite3
+API: REST API
+Kimlik doğrulama: Express-session
+Şifre güvenliği: bcrypt
+Görsel tasarımı: Modern CSS ve gerektiğinde Bootstrap
+İkonlar: Font Awesome
+Grafikler: Chart.js
+
+TypeScript, React, Vue veya başka bir frontend frameworkü kullanma. Projeyi Vanilla JavaScript ile geliştir.
+
+2. Kullanıcı rolleri
+
+Sistemde üç farklı kullanıcı rolü olsun:
+
+Müşteri
+Kayıt olabilme
+Giriş ve çıkış yapabilme
+Menüleri görüntüleyebilme
+Ürünleri kategorilerine göre filtreleyebilme
+Sepete ürün ekleyebilme
+Sepetindeki ürünlerin miktarını değiştirebilme
+Sipariş oluşturabilme
+Sipariş geçmişini görüntüleyebilme
+Sipariş durumunu takip edebilme
+Masa rezervasyonu yapabilme
+Rezervasyonlarını görüntüleyebilme ve iptal edebilme
+Restoran yöneticisi (Admin)
+Yönetim paneline erişebilme
+Menü kategorileri ekleme, düzenleme ve silme
+Ürün ekleme, düzenleme ve silme
+Ürün fiyatlarını değiştirme
+Ürün fotoğraflarını yönetme
+Ürünlerin stok ve aktiflik durumunu değiştirme
+Gelen siparişleri görüntüleme
+Sipariş durumlarını güncelleme
+Rezervasyonları görüntüleme
+Rezervasyonları onaylama veya reddetme
+Masa yönetimi
+Günlük ve aylık satış raporlarını görüntüleme
+Kullanıcıları görüntüleme
+Personel
+Gelen siparişleri görüntüleme
+Sipariş durumlarını güncelleme
+Rezervasyonları görüntüleme
+Rezervasyon durumlarını güncelleme
+
+Her kullanıcının yalnızca kendi yetkilerine uygun sayfalara erişmesini sağla.
+
+3. Müşteri arayüzü
+
+Modern bir restoran web sitesi tasarla.
+
+Ana sayfada:
+
+Restoran logosu ve navigasyon menüsü
+Karşılama alanı (Hero Section)
+Öne çıkan yemekler
+Menü kategorileri
+Popüler ürünler
+Restoran hakkında kısa bilgi
+İletişim bilgileri
+Footer
+
+Menü sayfasında:
+
+Kategorilere göre ürün listeleme
+Ürün fotoğrafı
+Ürün adı
+Açıklaması
+Fiyatı
+Sepete ekleme butonu
+Ürün arama özelliği
+
+Tasarım mobil, tablet ve masaüstü cihazlara uyumlu olsun.
+
+4. Sepet ve online sipariş sistemi
+
+Müşteriler ürünleri sepete ekleyebilsin.
+
+Sepet özellikleri:
+
+Ürün ekleme
+Ürün silme
+Ürün miktarını artırma ve azaltma
+Ara toplam hesaplama
+Toplam tutar hesaplama
+Sipariş notu ekleme
+
+Sipariş oluşturulurken:
+
+Müşterinin bilgileri alınsın.
+Sipariş türü seçilsin (masada servis veya gel-al).
+Masada servis seçilirse uygun masa seçilebilsin.
+Sipariş özeti gösterilsin.
+Sipariş veritabanına kaydedilsin.
+
+Gerçek ödeme entegrasyonu şimdilik kullanma. Ödeme yöntemini örnek olarak kapıda ödeme veya restoranda ödeme şeklinde sun.
+
+5. Sipariş takip sistemi
+
+Siparişlerin aşağıdaki durumları olsun:
+
+Yeni sipariş
+Onaylandı
+Hazırlanıyor
+Hazır
+Teslim edildi
+İptal edildi
+
+Müşteriler siparişlerinin güncel durumunu kendi hesaplarından takip edebilsin.
+
+Yönetici sipariş durumunu değiştirdiğinde müşteri tarafında durum güncellensin.
+
+Gerekirse polling yöntemiyle belirli aralıklarla API üzerinden sipariş durumu kontrol edilsin.
+
+6. Masa rezervasyon sistemi
+
+Müşteriler restoran için rezervasyon oluşturabilsin.
+
+Rezervasyon formunda:
+
+Ad soyad
+Telefon numarası
+Rezervasyon tarihi
+Rezervasyon saati
+Kişi sayısı
+Masa tercihi
+Ek açıklama
+
+Rezervasyon durumları:
+
+Beklemede
+Onaylandı
+Reddedildi
+İptal edildi
+Tamamlandı
+
+Önemli kurallar:
+
+Aynı masaya aynı zaman diliminde çakışan rezervasyon yapılamasın.
+Masa kapasitesi kontrol edilsin.
+Geçmiş tarih için rezervasyon yapılamasın.
+Yönetici rezervasyonları onaylayabilsin veya reddedebilsin.
+Rezervasyon iptal edildiğinde masa tekrar müsait olsun.
+7. Restoran yönetim paneli
+
+Admin paneli modern bir dashboard tasarımına sahip olsun.
+
+Dashboard üzerinde:
+
+Toplam sipariş sayısı
+Bugünkü sipariş sayısı
+Günlük ciro
+Aylık ciro
+Toplam müşteri sayısı
+Bekleyen rezervasyon sayısı
+Son siparişler
+Son rezervasyonlar
+Satış grafikleri
+
+bulunsun.
+
+Yönetim panelinde sidebar navigasyon kullan.
+
+Sidebar menüsü:
+
+Dashboard
+Siparişler
+Menü yönetimi
+Kategoriler
+Ürünler
+Rezervasyonlar
+Masalar
+Müşteriler
+Personel
+Raporlar
+Ayarlar
+Çıkış yap
+8. SQLite veritabanı tasarımı
+
+SQLite kullanarak ilişkisel ve normalize edilmiş bir veritabanı oluştur.
+
+Aşağıdaki tabloları oluştur:
+
+users
+categories
+products
+orders
+order_items
+reservations
+tables
+restaurant_settings
+
+Gerekli alanları ve ilişkileri kendin belirle.
+
+Kurallar:
+
+Primary key ve foreign key kullan.
+Foreign key kontrollerini etkinleştir.
+Gerekli alanlara NOT NULL kısıtlamaları ekle.
+Uygun alanlara UNIQUE kısıtlamaları ekle.
+Tarih ve saat bilgilerini tutarlı formatta sakla.
+Fiyatları kayan noktalı sayı yerine kuruş cinsinden integer olarak sakla.
+Sipariş oluşturulurken sipariş ve sipariş kalemlerini transaction içerisinde kaydet.
+Silinen ürünlerin eski sipariş geçmişini bozmamasını sağla.
+Gerekli veritabanı indekslerini oluştur.
+
+Veritabanı ilk çalıştırmada otomatik oluşturulsun. Ayrıca örnek kategoriler, ürünler, masalar ve bir yönetici hesabı için seed mekanizması oluştur.
+
+9. Backend ve API
+
+Backend kodlarını modüler bir mimariyle oluştur.
+
+Örnek klasör yapısı:
+
+routes/
+controllers/
+services/
+middleware/
+database/
+models/
+utils/
+public/
+views/
+
+REST API endpointleri oluştur.
+
+Örnek endpointler:
+
+POST /api/auth/register POST /api/auth/login POST /api/auth/logout
+
+GET /api/categories POST /api/categories PUT /api/categories/:id DELETE /api/categories/:id
+
+GET /api/products POST /api/products PUT /api/products/:id DELETE /api/products/:id
+
+POST /api/orders GET /api/orders GET /api/orders/:id PUT /api/orders/:id/status
+
+POST /api/reservations GET /api/reservations PUT /api/reservations/:id/status
+
+GET /api/tables POST /api/tables
+
+GET /api/admin/dashboard
+
+Tüm endpointlerde gerekli doğrulama ve hata yönetimi mekanizmalarını oluştur.
+
+10. Güvenlik
+Şifreleri bcrypt ile hashle.
+SQL injection saldırılarına karşı parametreli sorgular kullan.
+Kullanıcı rollerini kontrol et.
+Yetkisiz kullanıcıların admin paneline erişmesini engelle.
+Session güvenliğini sağla.
+Form verilerini backend tarafında doğrula.
+XSS ve CSRF risklerine karşı gerekli önlemleri uygula.
+Hassas bilgileri frontend tarafına gönderme.
+11. Tasarım beklentisi
+
+Profesyonel bir restoran yönetim yazılımı görünümü oluştur.
+
+Tasarım özellikleri:
+
+Sade ve modern arayüz
+Beyaz ve koyu renklerin dengeli kullanımı
+Turuncu veya kırmızı vurgu renkleri
+Yuvarlatılmış kartlar
+Modern butonlar
+Responsive sidebar
+Kolay kullanılabilir formlar
+Sipariş durumları için renkli etiketler
+Modern dashboard grafikleri
+
+Müşteri arayüzü ile admin paneli görsel olarak birbirinden farklı ama aynı tasarım diliyle uyumlu olsun.
+
+12. Proje geliştirme kuralları
+
+Projeyi tek seferde yüzeysel kodlarla oluşturma.
+
+Şu sırayla ilerle:
+
+Proje mimarisini ve klasör yapısını oluştur.
+SQLite veritabanını ve tablolarını oluştur.
+Seed verilerini hazırla.
+Backend ve API endpointlerini geliştir.
+Kullanıcı kayıt ve giriş sistemini oluştur.
+Müşteri arayüzünü geliştir.
+Sepet ve sipariş sistemini geliştir.
+Sipariş takip sistemini geliştir.
+Rezervasyon sistemini geliştir.
+Admin panelini geliştir.
+Güvenlik kontrollerini ekle.
+Tüm sistemi test et.
+
+Her aşamada çalışan kod üret.
+
+Kodları eksiksiz ver. Kullanılmayan veya boş dosyalar oluşturma. Bir dosyayı güncellediğinde dosyanın tamamını göster.
+
+13. Teslim edilmesi gerekenler
+
+Projenin sonunda şunları hazırla:
+
+Eksiksiz proje kaynak kodları
+SQLite veritabanı oluşturma sistemi
+Örnek veriler
+package.json
+.env.example
+README.md
+Kurulum talimatları
+Çalıştırma talimatları
+Örnek admin giriş bilgileri
+API endpoint dokümantasyonu
+
+Uygulama npm install ve npm start komutlarıyla yerel bilgisayarda çalışabilsin.
+
+Önemli: Önceliğin çalışan, veritabanıyla gerçekten entegre edilmiş bir uygulama geliştirmek olsun. Sadece görsel tasarım veya statik HTML üretme. Tüm CRUD işlemleri gerçek SQLite veritabanı üzerinde çalışsın.
+
+3. PROMPT:
+
+Projeyi tüm gereksinimleriyle birlikte build et ve çalıştır.
+
+4. PROMPT:
+
+siteye giriş ve yüklenmesi çok yavaş gerçekleşiyor ve loadingte takılıyor. :3000/api/auth/login:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+:3000/api/auth/login:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+:3000/api/auth/login:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+:3000/api/auth/login:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+:3000/api/auth/login:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+:3000/api/auth/register:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+:3000/api/auth/register:1  Failed to load resource: the server responded with a status of 403 (Forbidden)
+(B u prompttaki hata kodları tarayıcıda f12 'ye basılarak kopyalanmıştır.Tarayıcı tarafında bir hata alındığında f12  'ye basılarak hata kodları görülebiir.)
+
+5. PROMPT:
+
+Önceki oturumların siparişleri de yeni kullanıcıların sipariişlerinde görünüyor, sipariş verildiğinde kullanıcı giriş yapmasına rağmen ad-soyad istiyor, ürünlerin resimleri yok, admin panelinde masalar pasife alındığında ne olduğu belli değil aktife alma gelmiyor.Bunların düzeltilmesi gerekiyor.
+
+6. PROMPT:
+
+rezervasyon yapılırken seçtiğimiz masa deil admin panelinde farklı masa görünüyor.Admin ve personel oturumlarında sipariş verme işlemi olmasın.Masa rezervasyonunda da kullanıcı bilgileri otomatik doldurmuyor. Kullanıcı giriş yaptığı zaman anasayfada bannerda resim hatası var.Bunları düzeltir misin?
+
+7. PROMPT:
+
+Kullanıcının rezerve ettiği masa admin tarafında yönetim panelinde onaylandıktan sonra masalar bölümünde dolu görünmüyor.Bunun düzeltilmesi gerekiyor

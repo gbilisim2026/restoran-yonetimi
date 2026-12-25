@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lezzet Sofrası</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#ana-sayfa"><span><i class="fa-solid fa-utensils"></i></span><b>Lezzet Sofrası</b></a>
+    <nav>
+      <a href="#ana-sayfa">Ana Sayfa</a><a href="#menu">Menü</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="header-actions">
+      <button id="accountBtn" class="icon-btn"><i class="fa-regular fa-user"></i><span>Giriş</span></button>
+      <button id="cartBtn" class="cart-btn"><i class="fa-solid fa-bag-shopping"></i><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="ana-sayfa" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">İstanbul'ın lezzet durağı</span>
+        <h1>Her lokmada<br><em>mutlu bir hikâye.</em></h1>
+        <p>Özenle hazırlanan lezzetler, sıcak bir ortam ve hızlı servis.</p>
+        <a class="primary-btn" href="#menu">Menüyü Keşfet <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-image"><img src="/images/hero.svg" alt="Lezzet Sofrası restoran bannerı"></div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="section-heading"><div><span class="eyebrow">Lezzetlerimiz</span><h2>Menü</h2></div>
+        <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" placeholder="Ürün ara..."></label>
+      </div>
+      <div id="categoryTabs" class="category-tabs"></div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="hakkimizda" class="about section">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Restoran içi">
+      <div><span class="eyebrow">Bizim hikâyemiz</span><h2>Kaliteden ödün vermeden, sofranıza mutluluk taşıyoruz.</h2><p>Yerel ürünler ve özgün tariflerle hazırladığımız yemekleri, özenli servisle sunuyoruz.</p></div>
+    </section>
+
+    <section id="iletisim" class="contact section">
+      <div><span class="eyebrow">Bize ulaşın</span><h2>Rezervasyon yapmak ister misiniz?</h2></div>
+      <button class="primary-btn" id="reservationBtn"><i class="fa-solid fa-calendar-check"></i> Masa Rezervasyonu</button>
+      <div class="contact-info"><p><i class="fa-solid fa-location-dot"></i> İstanbul, Türkiye</p><p><i class="fa-solid fa-phone"></i> 0212 555 44 33</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span><i class="fa-solid fa-utensils"></i></span><b>Lezzet Sofrası</b></a><p>© 2026 Lezzet Sofrası</p></footer>
+
+  <div id="authModal" class="modal"><div class="modal-card">
+    <button class="modal-close">&times;</button><div id="authForms"></div>
+  </div></div>
+
+  <div id="cartDrawer" class="drawer"><div class="drawer-head"><h3>Sepetim</h3><button class="drawer-close">&times;</button></div><div id="cartItems" class="cart-items"></div><div id="cartFooter" class="cart-footer"></div></div>
+  <div id="overlay" class="overlay"></div>
+
+  <div id="checkoutModal" class="modal"><div class="modal-card checkout-card">
+    <button class="modal-close">&times;</button><h3>Sipariş Bilgileri</h3><form id="checkoutForm">
+      <div class="form-grid">
+        <label>Ad Soyad<input name="customer_name" required></label><label>Telefon<input name="customer_phone" required></label>
+        <label>Sipariş Türü<select name="order_type" id="orderType"><option value="pickup">Gel-Al</option><option value="dine_in">Masada Servis</option></select></label>
+        <label id="tableField" class="hidden">Masa<select name="table_id" id="tableSelect"></select></label>
+        <label>Ödeme<select name="payment_method"><option value="cash">Kapıda Ödeme</option><option value="restaurant">Restoranda Ödeme</option></select></label>
+        <label class="full">Sipariş Notu<textarea name="note" rows="3"></textarea></label>
+      </div><div id="checkoutSummary" class="checkout-summary"></div><button class="primary-btn full-btn" type="submit">Siparişi Oluştur</button>
+    </form>
+  </div></div>
+
+  <div id="reservationModal" class="modal"><div class="modal-card">
+    <button class="modal-close">&times;</button><h3>Masa Rezervasyonu</h3><form id="reservationForm">
+      <div class="form-grid">
+        <label>Ad Soyad<input name="name" required></label><label>Telefon<input name="phone" required></label>
+        <label>Tarih<input type="date" name="reservation_date" required></label><label>Saat<input type="time" name="reservation_time" required></label>
+        <label>Kişi Sayısı<input type="number" name="guests" min="1" max="20" required></label><label>Masa<select name="table_id" id="reservationTables" required></select></label>
+        <label class="full">Açıklama<textarea name="note" rows="3"></textarea></label>
+      </div><button class="primary-btn full-btn" type="submit">Rezervasyon Oluştur</button>
+    </form>
+  </div></div>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
